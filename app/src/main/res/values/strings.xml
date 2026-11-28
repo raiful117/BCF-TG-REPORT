@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BCF Report</string>
+    <string name="tool_banner_title">BCS REPORT TOOL</string>
+    <string name="tool_subtitle">Telegram Moderation &amp; Report Engine</string>
+    <string name="channel_url">https://t.me/BLACK_CYBER_FORCE</string>
+    <string name="developer_handle">\@BcS_RaiFuL</string>
+    <string name="developer_url">https://t.me/BcS_RaiFuL</string>
+    <string name="my_telegram_url">https://my.telegram.org</string>
+    <string name="telegram_support_url">https://telegram.org/support</string>
+
+    <string name="nav_report">Report</string>
+    <string name="nav_sessions">Sessions</string>
+    <string name="nav_guide">Guide</string>
+
+    <string name="cd_hero_banner">Tactical cyber radar command banner</string>
+    <string name="cd_add_session">Add new Telegram session</string>
+    <string name="cd_delete_session">Delete session</string>
+    <string name="cd_fetch_target">Resolve target info</string>
+    <string name="cd_start_report">Start report dispatch</string>
+    <string name="cd_stop_report">Stop active report run</string>
+    <string name="cd_open_channel">Open Black Cyber Force channel</string>
+    <string name="cd_open_developer">Open developer Telegram profile</string>
+    <string name="cd_clear_logs">Clear execution console</string>
+    <string name="cd_randomize_gmail">Generate random Gmail address</string>
+    <string name="cd_open_web_support">Open Telegram Support website</string>
+    <string name="cd_send_email_report">Open Email app with report</string>
+    <string name="cd_copy_report">Copy report text</string>
+</resources>

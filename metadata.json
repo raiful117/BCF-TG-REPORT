@@ -1,0 +1,6 @@
+{
+  "name": "BCF Report",
+  "description": "Telegram moderation and report automation client with multi-session management, channel intel lookup, and paced report dispatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
